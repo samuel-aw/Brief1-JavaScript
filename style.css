@@ -1,0 +1,22 @@
+body {
+    text-align: center;
+    margin: 0;
+    color: wheat;
+    overflow-x: hidden;
+}
+
+div {
+    border: 6px solid wheat;
+    transition: 0.25s ease;
+    background: black;
+    padding: 10px;
+    margin: 50px;
+}
+
+p {
+    visibility: hidden;
+}
+
+.show-response {
+    visibility: visible;
+}
